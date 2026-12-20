@@ -1,0 +1,30 @@
+{
+    "model_type": "DecisionTreeRegressor",
+    "multi_output": true,
+    "targets": [
+        "heating_load",
+        "cooling_load"
+    ],
+    "features": [
+        "relative_compactness",
+        "surface_area",
+        "wall_area",
+        "roof_area",
+        "overall_height",
+        "orientation",
+        "glazing_area",
+        "glazing_area_distribution"
+    ],
+    "best_params": {
+        "min_samples_split": 15,
+        "min_samples_leaf": 1,
+        "max_features": null,
+        "max_depth": 8,
+        "criterion": "squared_error",
+        "ccp_alpha": 0.0
+    },
+    "best_cv_neg_mean_absolute_error": -0.7585366510953311,
+    "training_rows": 614,
+    "test_rows": 154,
+    "random_state": 42
+}
